@@ -18,6 +18,10 @@ Instead of relying on heavy, black-box anonymizers that frequently mangle `iptab
 
 ---
 
+<img width="100%" alt="1" src="https://github.com/user-attachments/assets/78abe31a-ecbe-445b-8faf-a55ec7db60c0" />
+
+---
+
 ## 🛠️ Prerequisites
 
 Ensure you have the required utilities installed:
